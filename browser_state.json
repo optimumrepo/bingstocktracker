@@ -55,7 +55,7 @@
       "value": "4b6df805-3f75-446a-bfb9-9c5c88b492b4",
       "domain": "rewards.bing.com",
       "path": "/",
-      "expires": 1827746447.438678,
+      "expires": 1827746738.939584,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -65,7 +65,7 @@
       "value": "AikJ8g9busNBp1e7VGlRhdI",
       "domain": "login.microsoftonline.com",
       "path": "/",
-      "expires": 1798802447.697175,
+      "expires": 1798802740.237134,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
@@ -473,16 +473,6 @@
       "sameSite": "None"
     },
     {
-      "name": "ai_session",
-      "value": "I8xpiXu5QftcgWN/WfM+MG|1796138742611|1796210447440",
-      "domain": "rewards.bing.com",
-      "path": "/",
-      "expires": 1796212247,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
       "name": "esctx-e7RPRFYgBoA",
       "value": "BgABCQEAAAA9VeaV3ywaSLp1O3c4_Et5RXZvU3RzQXJ0aWZhY3RzDQAAAAAALVA5Iiz_UVGH1EczQ8iiJMWBRd7abewvv21qQGcEgJI2ZNTckH_ZNwodg_LxDuqazEyn9QfVBGYsFQBLFefC_OM7amwswa0nHBbTIH6ihWUXAdv48H4n3jMRbI5OucIyhnckXUL35IbeQfAnKGkUbaaC_J9XcjdcBMcsid6X7nL9ZSp6-TFynaVgocQJk48vfnTHcla1PWAaWcbw4LKPDXSk27SxdcKtlwYFgBfciLFUrMka5_wUgbv9nTR3LX0luGtUkzIIqKEEbeA8qv-Jm_FokpCVaWdndZ5eaJX7z3Ut9XCH4lN32Y68MDukrZ1Q-vni0jOZNmEN9U6wdVpjaIuWwe6GOStriWG_rk3zgw7bKXqikV364BSWoradK_78-HztwmMORZtH7xeHP7ZUOedvgqLJ_NzVHnzsYl98idPSG7d6YE5ZsThXu7LffFiJQAGKemIlJk3vt0v4hZZ2fWuSNZiZhYHjxBSSMUvrCQ5OZdKi69MkoJtfkLtyPON4FMo5q-EQGK8hmmWntM43W-hYRJ1tN6beMTxruiEMNbgpfeB_5boeWDxercj_Mo7RfrdT0gK_4zv-d46reRcLj0qHxvdfv94-rgJHY1NnO1s8dw5c94a-aWY7cU2eU2eZn8VMjWV2Ujra-1Xo9CjkLgarFWQDFz7cYEzqCymkBKdDfwYMtMdbz_y2g_5Ba4UIIAA",
       "domain": ".login.microsoftonline.com",
@@ -548,6 +538,36 @@
       "domain": ".login.live.com",
       "path": "/",
       "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ai_session",
+      "value": "I8xpiXu5QftcgWN/WfM+MG|1796138742611|1796210738944",
+      "domain": "rewards.bing.com",
+      "path": "/",
+      "expires": 1796212538,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "esctx-eZqaKZ2s08",
+      "value": "BgABCQEAAAA9VeaV3ywaSLp1O3c4_Et5RXZvU3RzQXJ0aWZhY3RzDQAAAAAAiQ1VorUvy-53C1LAPGr2oe7pTOQIvhEPbj-dM-bBYxQM7oPHexSSTvwcvipYPElA-uRsgrR9wW5aQlI2yOU6xI4I-TR7LX6CKaZ7kOdKSgjPt70wy6TECceJXOh6wF7vaFEqWijDYnL1BL5PQPdBW7U6uplmvaPvrkepZM3zQO_TKq3uGute-mVQ0LqxCh4RYp0WoRKfq-keidTHW-c73dRUqPDQjskMfD8--N2YY4jm6pYbXRIM8-Gq9jl6r_o2ygYaG3OXuwxasGQiuCRvOtNDPDkjJiVOtOWbbv4xhDcB5UJqX9m0EFNI03DgdyJg7JdHBzCGGfmLOWaYQ80kkedliG3Op878RkHf8N5ZI5HK8JBe9NRZ2jrwKPWeuqhk0mAPht7No5SxgS07tPcVz3mrq2z2LDra27lqLzvExIpT8I2A-ZgazzEe5wpADqUotAt0E_kBEf_tmfJfX3ZWODsqTyX4uh5TRQH5QS7JXZnvZQXakgKxvhRhyTS9tWXnNzLb-LyAxEuREljfNNlfQoli4BGM7zJzJ6j7BiJijm6nLXdJbvU2xynSBUR-jIteyBwczhjIgWgjDLkwHwP5aXgMUrTC1zTkAdkkFc0GscmZTwvl5dSOzCNa1cBdTSguCgooTtlJYBg_qent5ltfr1e5d1gZPg7THu9mEp8fP7huY2KrzxCH0ormpTQNe30sIAA",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": 1796212240.206021,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "esctx-05MqdQRQ708",
+      "value": "BgABCQEAAAA9VeaV3ywaSLp1O3c4_Et5RXZvU3RzQXJ0aWZhY3RzDQAAAAAAuudHBo6u2yXyX-VXS8tA1NEZzB57oe2Z5WAd-PTWuagRzlvojeY8Z80oUReLFbjUUPlAlgfui47X_pAw1O_FtvMXwHFgh1CZ-rNLQK4q1xXzcukWiWRKH7obOa6p6XuRyONp911EWA_dQyg8AjNY-GinkDfux9Mmr1Jdghhd3BsHT-7HFpqJdnDAACBQnFFap9sMW6G5j3bYh9iCgO7aisHP7ARsOpKEYGz370aJ-32Q73OjfSWEoAXUzkEOKcrVZ8XywGeO_y0nhrZQZ4_qEsVVb0QXzYLW4T_wq7XYHx7T4GrbJzo9TrBXOC7eb3lXROMGvw1t77T1q0mi93fAcdYeBc7wrhCgvMiusQHzkpqttVKjXXTjYymZvesqKo7_JeiazS-yuj86tjAKTyIobA5FGOcDB0i_5innTHN1shFww57yhgCSq1W7WO183dOZKiWuKzLZ-Ay5NO1aicTos5DprLrUNO9DWA9FcytA2A_WLka3OMu34dFksq49r2-fhgYb2Uz3enRYJruX9XM2HnLkbPnSAHkdVSdXjdjXizYLupuNPcudwsGt_fz-uzx0EilNHLzBHDHnHE5tuck-YG92Aqu1jtsdfbV7v_IBau6PGE9MK7P6ZP5HXBl6ZEcX9xxW-CvV0EPAOuFhsqMC_ndLC8jyF2M6Hu4bNAEen0x0PHARsXVXEPRhiScNmEoiIAA",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": 1796212240.237058,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
