@@ -55,7 +55,7 @@
       "value": "4b6df805-3f75-446a-bfb9-9c5c88b492b4",
       "domain": "rewards.bing.com",
       "path": "/",
-      "expires": 1827837657.79622,
+      "expires": 1827837952.39248,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -453,16 +453,6 @@
       "sameSite": "None"
     },
     {
-      "name": "ai_session",
-      "value": "dCRaPWPNSk4eEbOYerYBLR|1796225472199|1796301657799",
-      "domain": "rewards.bing.com",
-      "path": "/",
-      "expires": 1796303457,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
       "name": "MSPRequ",
       "value": "id=N&lt=1796301657&co=0",
       "domain": ".login.live.com",
@@ -528,6 +518,16 @@
       "domain": ".microsoft.com",
       "path": "/",
       "expires": 1796303459.562953,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ai_session",
+      "value": "dCRaPWPNSk4eEbOYerYBLR|1796225472199|1796301952393",
+      "domain": "rewards.bing.com",
+      "path": "/",
+      "expires": 1796303752,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
