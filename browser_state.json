@@ -55,7 +55,7 @@
       "value": "4b6df805-3f75-446a-bfb9-9c5c88b492b4",
       "domain": "rewards.bing.com",
       "path": "/",
-      "expires": 1828328742.532097,
+      "expires": 1828329048.631915,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -65,7 +65,7 @@
       "value": "AikJ8g9busNBp1e7VGlRhdI",
       "domain": "login.microsoftonline.com",
       "path": "/",
-      "expires": 1799384742.699728,
+      "expires": 1799385048.929967,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
@@ -391,26 +391,6 @@
       "sameSite": "None"
     },
     {
-      "name": "MS0",
-      "value": "6a94f68fa63047349c36cbf4a78b0c65",
-      "domain": ".microsoft.com",
-      "path": "/",
-      "expires": 1796792744.768476,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "esctx-Co3h0WcJgw4",
-      "value": "BgABCQEAAAA9VeaV3ywaSLp1O3c4_Et5RXZvU3RzQXJ0aWZhY3RzDQAAAAAAY00NZWMo1TFgn7l9JFGLAnTIoj9zRCUVbGliE_4TNXLuDcFDKhVjsoONbeRK8zoYA6zYJDB9tFzk4PHMQ3EqVy2XoQhWR4lksLgmfsVj2jUojkjlwzdgEL4V1ctVh-pIlai7mj16eodW35E-Y9aMcEyuB4SZ8cWsa6ZumzmxgypbUqeSC_8yEnVcKQ-NXQZ-7TVFedKjk8rjAwaRbrSCkvBKHNZ0KgxEgxH0I0An4TEgDH6ZIimCwqmM-lDNUsoORHdyP12s0-TRH6R4Lxb0GEuXTz5_AFwzcsvyAggiFH39VAl21gu-RTTX3ERyoduDMKxeR8VXIH1yEtLa3TGOIHd4-JDr4Dg7jEbwb1Je0ZcVDIagMCCUS15IJv2a9ZqQhHFscieOQlj-usOXmSxO3NZ6UX_1_vUFBISsXBxC1p-QASSfHGmcFFNVGNyHwGEhj7DQJ9Rs12-6FiawtKGanSa9iLNX_8lTdJKaIolcvnL7wkoTYZg0S3CkxQ-gk0AWX5D8rpSLS6dxOhO2C9deb0SCIYR8uOSmwnZzg_b-ELjHU6RgN9k2UAo5YdLRPEMIv-IAB0VjR1tSkJ0SiLTvztcULL3k-H_Kh-N8HUftty8rAf7x_BnfyuK6IojpqBhd8eJ832kE74NCQce-i0hgvxiDKGGw3cdDEci-AewK7o_1gr-AgpEI4Ovr25FGU5jaIAA",
-      "domain": ".login.microsoftonline.com",
-      "path": "/",
-      "expires": 1796792753.614669,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
       "name": "rn_SID",
       "value": "22D87E44FA77686E28A7666EFB8F69A6",
       "domain": "rewards.bing.com",
@@ -469,16 +449,6 @@
       "path": "/",
       "expires": 1796793984.817187,
       "httpOnly": true,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "ai_session",
-      "value": "sdU7GmAjPwtmAVuVHoAiCB|1796744750615|1796792742535",
-      "domain": "rewards.bing.com",
-      "path": "/",
-      "expires": 1796794542,
-      "httpOnly": false,
       "secure": true,
       "sameSite": "None"
     },
@@ -549,6 +519,36 @@
       "path": "/",
       "expires": -1,
       "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ai_session",
+      "value": "sdU7GmAjPwtmAVuVHoAiCB|1796744750615|1796793048633",
+      "domain": "rewards.bing.com",
+      "path": "/",
+      "expires": 1796794848,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "esctx-BEABLjYLvYQ",
+      "value": "BgABCQEAAAA9VeaV3ywaSLp1O3c4_Et5RXZvU3RzQXJ0aWZhY3RzDQAAAAAADCPmU14nwQB_a914DTnWmO4b4R-HmNsqdgbERz2q4v9B5wp-MNdq3p5aqwoSnjSxO6xA_JjgxAI6nQ0Dl1asYRZkNhZltSpypJj6Xlu91Z21SBFqbneZzPQLwEZkXohggFk-XEd70c_Z4wrID-2WewFsNmjzYSOjBQTisFtdmMAH8Q4PEUg2ZUdbH0Lims6INF00OlDio4uRf37W5-62DBP4E9iUbILGevr7v2Nwz6mzCOhvy08KtdnJWdBGiOKYDbA03FQKPP8QUAEzjAFhWTVwH0C6PSEIHavCWQ50C191iytrL3E5DMMAjNSrFOslgar-ccUlKosXfS-3Xl7Ktb4CQAdZW1Xrf_IqbAKJUC1GK1gd54qSE7ZZKlZ7_4vitDY7S0uSpDUNKnIFw2Gr_FYRsfPm5tZNz6RyXaMswndiK2KOdYS41wCDV3akztU8Et3Vae3aiSC7UDncZuxWmH0H55wIuykw55QOm9nfHnq4ziPoqQfJ_8C8-brFJc1AetoaRrtoA3vu4cEnbuYOZ31oUAv8kN30N-FptkAew2_K0TG-WQabdEOw8bXsUe-k3NpIoQiNeT17CJH0afkDrCCeEgmob9906Yd4qTkG4ljrTDkeBiiXsHQcRKplsUAruyYaPW0w_Lcp5Can-NEHGcq7dvdxOQb_HaOmfQhJPZVnLkJl8H9uxjbHoDDbT5guIAA",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": 1796794548.929905,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MS0",
+      "value": "b71c38d26d2d4016bc16101197039cb7",
+      "domain": ".microsoft.com",
+      "path": "/",
+      "expires": 1796794851.020252,
+      "httpOnly": false,
       "secure": true,
       "sameSite": "None"
     }
