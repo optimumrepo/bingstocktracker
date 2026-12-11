@@ -55,7 +55,7 @@
       "value": "4b6df805-3f75-446a-bfb9-9c5c88b492b4",
       "domain": "rewards.bing.com",
       "path": "/",
-      "expires": 1828547155.717753,
+      "expires": 1828547456.753636,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -65,7 +65,7 @@
       "value": "AikJ8g9busNBp1e7VGlRhdI",
       "domain": "login.microsoftonline.com",
       "path": "/",
-      "expires": 1799603156.001254,
+      "expires": 1799603456.916196,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
@@ -391,16 +391,6 @@
       "sameSite": "None"
     },
     {
-      "name": "esctx-Ws7yJt3Fdtk",
-      "value": "BgABCQEAAAA9VeaV3ywaSLp1O3c4_Et5RXZvU3RzQXJ0aWZhY3RzDQAAAAAAQs82Br3Bcar4K3dAb-3BCgCP_HcVxor3Ts-zbHzd6WcoYFfYbdBxjxIDhtZyVK9ypGwNfcPBegOaSw5PdWt0BB_fgCxbs3WGzJNUjGTdbPTjp59hjfa7vD3-phkzlLbUaogYrILlOkzN8W4inwwQ4lqtlBgJMOn0suNBgJEc3_OAonouIgYsRXT4x04d6nf72a4VVC5gp0IAZMWtSF-SgytXB-AyykaRF0krWfmLePeQuQeb_oANrlh-pBhQqrpsQTdVx62EcNkK8YDDq3vZJ9gjZyH2pK3IF0aTE6Fkz_uxe5yzG490Lo2YzAEJGfLFNgyFKIYBao3JBWbuBa1PsKZ8m9DNvYGZrn8KIkiIKWd_pswzWTXcY4iVoMZH51mR_gn7RZQXs4xyMI2GRdtH537b5qLkwHakzcqnJ78qbuNCnGcCnCPe_EaH52gHleMGhZsxM1y566CTWOb9iUkBNcx_1c7Ri7gpJOkVb_gSq_ccqosiXUoWek1pATD6jirIF30G35MpNI4u1ib6NnZJ_n7rIRv3D6X-CJ3VjhdUACWgEhWXfKk1m1Hu4D43rmj7rrx8YhP4j-meg5mYROWsSnh5Q0f8L91HNar7DdLyli5fCo-y2s0nLDuk3MyQ2rBY7nZaBbUrSsTpkfpeABl0uaC-Bqd2bZM4CrSI62TeABNTZkgo40aj6XPWYPC2YRhsIAA",
-      "domain": ".login.microsoftonline.com",
-      "path": "/",
-      "expires": 1797011439.885697,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
       "name": "esctx-4cNHLowIM",
       "value": "BgABCQEAAAA9VeaV3ywaSLp1O3c4_Et5RXZvU3RzQXJ0aWZhY3RzDQAAAAAAV0iXxY4j_5pF-84-xOcCAn3eOgQgpkV38A65iUkP_IeaexD8WG2jBCbPMgek5ohHUzrMRNAFU6g7SjtrvfWehjiDZMSl_DoceMP5oYhoTpdIX4-jIZ3_Vif4S7-E33BTdFpo1-qj9TNGhAM0fzN8qwf-IuHFpoQfN_rpSXxyY-BBLjfESOGuuDGpWPkaKUrVck8yYsjmxdb-ziIhxP2YIJp_7lOqZtuylE9t0e-EcteICogdEVlBaoUHkvUSzXnIg5Tp-Pv8UzeqliofmNhzs20WJBA7HH0SYp9S3he8Nullo2UqX2lTixhgNWXcJ9d84KohbhBCkhQbvIid1T14cRWy45DwC18pNOAzT-VHkf_QNWI30D_L9j3nJDJnhauyEYuHkrMZnnfy6nKMagO5j-eHCoFP-Ge1DWIUEka6tGxlEe597YsCTqyTsAWYZjmNeufP_fLgLQvvB21YptAr_KADrqioL_KOl5ssU2xQu_94MzIprui-mQ3k4go7lcMzDs-YtFdRUMDZnaxxfQuEp3Fi_ew-FcvuzQ1aGks7bvvYuEmQYYb0bnwriPKtIostj7iokBGgrbnWCQByjesvNmrM5Fvy_zJW4VRkJefvFl6VNee6JiXx3DEKHZF5mGwoEQeWenjO7Pp8bfgCMjbiwNNJRetiTO3Sge9-vEujxX7O6AAiOqcYnELGAo4RsElQIAA",
       "domain": ".login.microsoftonline.com",
@@ -459,16 +449,6 @@
       "path": "/",
       "expires": 1797012540.754072,
       "httpOnly": true,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "ai_session",
-      "value": "fndJdVQvS3kSgzofEJZom/|1797004546379|1797011155721",
-      "domain": "rewards.bing.com",
-      "path": "/",
-      "expires": 1797012955,
-      "httpOnly": false,
       "secure": true,
       "sameSite": "None"
     },
@@ -538,6 +518,26 @@
       "domain": ".login.live.com",
       "path": "/",
       "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ai_session",
+      "value": "fndJdVQvS3kSgzofEJZom/|1797004546379|1797011456757",
+      "domain": "rewards.bing.com",
+      "path": "/",
+      "expires": 1797013256,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "esctx-OknOdsiC1A",
+      "value": "BgABCQEAAAA9VeaV3ywaSLp1O3c4_Et5RXZvU3RzQXJ0aWZhY3RzDQAAAAAAQZ0psxWt_TMXMnS07zzQknJOh7fNtNkBAlWmZ-0Dt0MRGFL507omMTNhrYxHVJeVV3YLTEbXmyjhdNRJvP-fw5_8MPy3xFGm3eCwYrL8jBgFd5_QenLikCRfn418h-yhK24-_AXmbUrnzzC-U-gmZq2xwmIyb2d8pJnctUWx6U7HCPuU751Y3DXxrDln7rsf5sxCiSNXnnJig4zNy2zePFsGhOFmjNiTcv2Cu3fV_UcLuzkpIUzLDUCbA1mmYsEEV2a4be3d9FZyhL64bov0LL6yx4MHBE-0R0uZW4_ogZogKncUZXvuyjIEmw4971m65b9zm7ORF3nID0-F_jBioFUT5f3IEvd7jJjUwDmXZX_2JPi-nRKTKL8cI6SvhW1L4K8dH4u0lHMA60nLlsHooDEeg0TKrOkKwMqb3LS8_IL5wQ3O4vPXwjeyAvUwQSfoP3ieRSUYvMgo3zVI484OEv3y1WvGZka_JlvON_gk_qdwwyqJHDra2RG-hinbtlpjWxcfGtzMllbQlPrGaNLThureGMrDYl4CCjM-9zsZKRREZch2dL1_gm1H_r5SyEX074lI2Gjy5lz8TDyurx5w6gLhkKyS81wVGXt9HW-aebmX9qxei-1mL0CVbP9mlZjidYzGWj-u_1pb9tR-jNzNCUlbRbp0YmDW0Xr8syD3qWmWBN95rIBdgllDD_WTy_A_IAA",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": 1797012956.91614,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
