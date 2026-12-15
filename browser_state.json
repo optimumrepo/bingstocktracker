@@ -55,7 +55,7 @@
       "value": "4b6df805-3f75-446a-bfb9-9c5c88b492b4",
       "domain": "rewards.bing.com",
       "path": "/",
-      "expires": 1828886735.23075,
+      "expires": 1828887045.720449,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -65,7 +65,7 @@
       "value": "AikJ8g9busNBp1e7VGlRhdI",
       "domain": "login.microsoftonline.com",
       "path": "/",
-      "expires": 1799942736.395206,
+      "expires": 1799943045.989795,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
@@ -391,18 +391,6 @@
       "sameSite": "None"
     },
     {
-      "name": "rn_SID",
-      "value": "330D2E18E70F671A0FD63628E6C46633",
-      "domain": "rewards.bing.com",
-      "path": "/",
-      "expires": 1797351043.519759,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None",
-      "partitionKey": "https://bing.com",
-      "_crHasCrossSiteAncestor": false
-    },
-    {
       "name": "esctx-KmivpmmnIc",
       "value": "BgABCQEAAAA9VeaV3ywaSLp1O3c4_Et5RXZvU3RzQXJ0aWZhY3RzDQAAAAAAIo54zGupg31nau03RFGBc7mFJ1kk5F5v0kW-Z5JCzAkbbL_45cbnsg9iFiNmRXhilNTpXcHXq7v0whg5NhWTq6Zs5cp6Grng0MspUmbR60RsOb1AjpaNl8bojEW5kgchdcq9J_TzdjpEdsUmMAjoJauK7ZKovu_us1nE_SdoDTio2Y2HzkKq3phJ7yAqfA5iA9XNZ0XJTG8Y9O98Ultu1lvGn1dzmFksAhlRXBuQOrDGFHpdosYsgT9EYcb66iwuW0Uv3WfbeVSZ_HjmrOU6-xRgiCQ-gKkXRHrz63Io61Puw-f0y2n8FlxrPYWMzHL87VNiMM2VQtpPoPEhwtzakZsrEV5wSTSYJwu1MJT0tEu_7BzXQrhleBOMhLw2T_Lj8qjvB4YyyK4j6dXB-C6maFbF4LMrxNHsNJ_NDwhAyhheqTWUEXt2e19l0sKJzlW7-b4PXqZzxkUIzxGuu9ZQ_-rEcxbLXPYjRiipKR6D3DdyGwdeKWoKav2VNsf76o9M2Ln3vLnuoNRJlGl2006L63fRksau1jjd33VtddWtxGeyt5sFc6WGCCRRQpC8uAP2h75h6ZCWomKw3prBr8W_DLYRm8ZkNQ850NZ4UGABw7BU6ycoP3zyfrJxDSuA9jxyF8EG6LOmXdKfvmq8RlDI_FDuoTAH-b6FbuPVpvUknvKiUv5Yb9-ee4T5VDd5Nzk0IAA",
       "domain": ".login.microsoftonline.com",
@@ -438,16 +426,6 @@
       "domain": ".microsoft.com",
       "path": "/",
       "expires": 1797352281.873535,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "ai_session",
-      "value": "jM6ywTfOiswNOXpmTEX4mm|1797264352021|1797350735233",
-      "domain": "rewards.bing.com",
-      "path": "/",
-      "expires": 1797350752,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -518,6 +496,38 @@
       "domain": ".login.live.com",
       "path": "/",
       "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "rn_SID",
+      "value": "1809C079F7F767470B41D849F6A966BE",
+      "domain": "rewards.bing.com",
+      "path": "/",
+      "expires": 1797352844.884448,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://bing.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "ai_session",
+      "value": "gfcO5tKz61OehPkrGMIt7r|1797351045345|1797351045723",
+      "domain": "rewards.bing.com",
+      "path": "/",
+      "expires": 1797352845,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "esctx-1wx9LCHzc",
+      "value": "BgABCQEAAAA9VeaV3ywaSLp1O3c4_Et5RXZvU3RzQXJ0aWZhY3RzDQAAAAAA0ZgEzyF0K1F7fqCzMsvUNrlWNZW9OuWhUIsXPfQdT55hSm8Vr64ThcYNQew1ZHK2yOQAsaRKuvmR8UlkMjUML3t3mluGhjwSbWJs7LDr-50on_C55e5g2CR1cfELlJbPnLNui-RLwrcVppsCcVmUlyxJny0auLTNN2LnmJExl-cR2qkvVEUCEVi59YGa3mMgc2hv2EBIN0no9myAkKPJ9KPby5N33vaTI_RzWVycW2Mp3BlBsA4QKAL1k1Bqfrk6JOmOcmBgC8GkLwlDTWJLjPJW_O3X9smIb7L5134rzzIMwb7KnCNdB5GWlBVdOjky-A97nByP8SKBxMJOnPRCnLsV0o41_dToC2QCcXOU1Rygns_Fk3BbGseg-skfEGNP_9JLW-xWNP0LU34om97TwlrJDDtx5zl8lCjyzxcGIOK3zZdj4_KdlNuLS7kgLCtNhWZlCX394yL0yik8e1B3s1EpPuuvcLco0nNORlD7h4saAKQhUK8cqUuR3S3c4628g7RP8XRkw4fq95LDOuvO0CrUWh_r1MKb_VjPRPhcMcEOmhzdRVWnhgmy1uNEvmwWsLUfYObEpfrw-jA0MfI8OixaQhJrLV1WKfMIS71-6qr5XLYb7l2mNocsiE5I_vnex4i8DC5TbQn51T4Nm89TGJpH1ZNrct6Y4_eCxNqqaudE1_go-IfVYe7eBtHJC-uyIAA",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": 1797352545.989714,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
