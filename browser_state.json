@@ -55,7 +55,7 @@
       "value": "4b6df805-3f75-446a-bfb9-9c5c88b492b4",
       "domain": "rewards.bing.com",
       "path": "/",
-      "expires": 1829001034.491411,
+      "expires": 1829001332.228575,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -65,7 +65,7 @@
       "value": "AikJ8g9busNBp1e7VGlRhdI",
       "domain": "login.microsoftonline.com",
       "path": "/",
-      "expires": 1800057035.51298,
+      "expires": 1800057333.449861,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
@@ -391,18 +391,6 @@
       "sameSite": "None"
     },
     {
-      "name": "rn_SID",
-      "value": "35475B3A20D3647E2FB7430B215865B8",
-      "domain": "rewards.bing.com",
-      "path": "/",
-      "expires": 1797465043.873705,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None",
-      "partitionKey": "https://bing.com",
-      "_crHasCrossSiteAncestor": false
-    },
-    {
       "name": "esctx-fwLeUiyv2z8",
       "value": "BgABCQEAAAA9VeaV3ywaSLp1O3c4_Et5RXZvU3RzQXJ0aWZhY3RzDQAAAAAAphfJPczHgmzf4oeIsmdSFN9t6WE0x1cR6HujCMsN7XoEpSvfhzoKnTlGoNFuc5p7b4m0BnXqpUOjXqpYwwnkNwwVrEDYazUNZ8P7CAsPKDtvo6v-U_ghk-ne4XWRmX9HisDoM45WFd-vmOP_54xbHElZ_IokQLljwYNo6vrc8JdM98-Rjbu32x-BrBewsnv3uiB2f8AQvvDDVwm37bdwunxVsm5ulKz7ma2o7MRakohBfa09ORitpq8zQP1gi0svsTN7ivDU5ezaNpoxdJgVxdMOAx2AYP73EKSv51zwdihLBdc-5cNuDFc9wKYJHeZ8b30b3iCDnSRgl_PKQK1jsHrLNjp7I8id_G0ZH_cL1Dos2OGPdjOWzitvPpCWaPJvqEf8ygOinGnARJwlYubMWVXHQfqDIqEZaFd2vRt-HXkp1PeZy3OOjHnR3JPQZ_ka97sZkG9Z3L9rRgQMSVdx7DX1d02TV_DI6ae67CGJ5_ovabqxskQgCqvYXDwwz-Rqr6sJSg8bW0ATnRx7tmRtx63nboZFePbu71hvptk7S9kaUFLZHRbmK96xc_f8Hj9-vW8D0aukClP1ZMDqJoFPxDOCIk1QpujBG3cO1TJkZ3dCxrOIskYA_8DIBTqb9Za2eHiz20wrAVVqh0OjlQNlv2GzSpJGNRfBsLZiQNK3S4QvZGeB8i154GJ6l9474IHgIAA",
       "domain": ".login.microsoftonline.com",
@@ -448,16 +436,6 @@
       "domain": ".microsoft.com",
       "path": "/",
       "expires": 1797466545.371981,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "ai_session",
-      "value": "Uld46TomVAr4SeBtTJ1p0d|1797437740857|1797465034493",
-      "domain": "rewards.bing.com",
-      "path": "/",
-      "expires": 1797466834,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -528,6 +506,38 @@
       "domain": ".login.live.com",
       "path": "/",
       "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "rn_SID",
+      "value": "27A55160BFF3643A33654951BED26537",
+      "domain": "rewards.bing.com",
+      "path": "/",
+      "expires": 1797467131.419165,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://bing.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "ai_session",
+      "value": "Uld46TomVAr4SeBtTJ1p0d|1797437740857|1797465332231",
+      "domain": "rewards.bing.com",
+      "path": "/",
+      "expires": 1797467132,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "esctx-7FcDQTmqJjw",
+      "value": "BgABCQEAAAA9VeaV3ywaSLp1O3c4_Et5RXZvU3RzQXJ0aWZhY3RzDQAAAAAAXFXGbLHoI3rySR66QanqjAVdV6ywnKuULlXXiJI57ZqIVuJuI3G3lQjabyhhUKPEMPWSKEcsKru-ej06OONfdRgCM882lyV0xf5f9oixa7rkPw9qWuIj_cf0jPo3w-0nAKTt4vMk6ycAM8bXwWKfIkt_urDGqEn9WKucM-crauFRMViwdvQANjNaqa_vKXoYhj0kzNslRQehTpVX8U3DHhrUDCtqAi7BdI2juGXr_9Cm5khCpMQFIBY_DD9-3DbcY-84_X-6twVgQb6XxXWn7ZGdW-Tzh9tEVVkY7hIeQaXbZZpWOddIlRbVDvwgQ9GICD395IHJPASkvMH9CqL56M8KSgxdF_1jSDXtkZbogVcnwRzvme_gjdsqcP6HGNiSI4I6_jjqS8_h2-9h_XXrv1ftQKuR5jULFBXqCYuGhj1ua8ZwN24RZgupvLjS7VTdU3uKdfQyBIH62lFHvbe6cw7wPLo213vEWlXcKhPBVLX0wCS9YEQNjtfakXc_2CWvK6zRZ_oRj3zHn-Sutn7yp1F43qxokWSFwFOx59Dq08TTRrQQ68aWyi9PzHZ-ccXgvd30SLllUARhhL31GFD400Dtd7iPQwWoo7T18LOHZWNpxHqVzk124bt6CrM-fx0ia00OHSLK_au4TkeWXfVg97mI9x5PRnV3vDekYsd7bEbrgsEgMt5DJDQDeCWV0wGWIAA",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": 1797466833.4498,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
