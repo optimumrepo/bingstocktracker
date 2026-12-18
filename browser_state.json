@@ -55,7 +55,7 @@
       "value": "4b6df805-3f75-446a-bfb9-9c5c88b492b4",
       "domain": "rewards.bing.com",
       "path": "/",
-      "expires": 1829102455.221818,
+      "expires": 1829102736.699568,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -65,7 +65,7 @@
       "value": "AikJ8g9busNBp1e7VGlRhdI",
       "domain": "login.microsoftonline.com",
       "path": "/",
-      "expires": 1800158456.236414,
+      "expires": 1800158736.784068,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
@@ -453,16 +453,6 @@
       "sameSite": "None"
     },
     {
-      "name": "ai_session",
-      "value": "6K8P+x+o9pkh4bpcNwTtLW|1797524144913|1797566455224",
-      "domain": "rewards.bing.com",
-      "path": "/",
-      "expires": 1797568255,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
       "name": "esctx-tfBuLQoFAc",
       "value": "BgABCQEAAAA9VeaV3ywaSLp1O3c4_Et5RXZvU3RzQXJ0aWZhY3RzDQAAAAAAhipOCPjiksm73v5_VTH9SyYZDZ-dNCMEVvhmqQCbt9MOZBm8_Dhna11I5rzCz1U8InJQ-q57adf7VYgpc2fNJz-zWKKWODkyyxOaU5Fc-qwvnRy3CCcVD6IMkvZCy0gcBvsS0ql5iKkN5Ge6sNIpM2ieDurcrP6Z99sruw9au-uwsrVJHkq8SGikuk9GyjbhXT2EeTx2POYMmKRcbiHHaS-mkAs02z6_At29OS5Mq1ToaK2FbiZj-UL9usGvcufj8pX0nwWAbsTj9BcNwqh2NHlHUYzJiEyZM5jUnmMwchJZtn1Dg_6cXEGflZtt7zOm_uEsvhBSuCzU_cJnYYKRumXkkw50sIzEBE478DTHmMWaSDNwsBJUDswDAegli6mMC4DngRtOcmSYeUMjU7K4FnK0O38cPSmzlpj_3K4Pjk8fYt8GC9pP7q2CuxK2DKy68BMV733vLy6bBLhoY-ygryejgy_FPZJce_asw1KZq2ANl7J9Juhk2P0l2yd9i8epxaek0ZAEJFIX-k8UVXO4Lon1GY0ixZATpiiIJgr38ZswnikS0IF2GNazjT4gB4sKtsSCWjZ-JUKYDex5_7o4xpnRbre93foCKdau756G46_ABuXC6bw-KHHEEw0KKc6sNcmhKDROnZ9ugUxTTdYpG2eqaWaqqHlzfFZknvX48FZDi0L3c9rSGa4ZP_x6jgjqIAA",
       "domain": ".login.microsoftonline.com",
@@ -528,6 +518,26 @@
       "domain": ".login.live.com",
       "path": "/",
       "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ai_session",
+      "value": "6K8P+x+o9pkh4bpcNwTtLW|1797524144913|1797566736704",
+      "domain": "rewards.bing.com",
+      "path": "/",
+      "expires": 1797568536,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "esctx-IYyL5jpioXo",
+      "value": "BgABCQEAAAA9VeaV3ywaSLp1O3c4_Et5RXZvU3RzQXJ0aWZhY3RzDQAAAAAAEffrws3Urqzho_BsI8idD46ICRJxcGAhVWBbDcEnrtMlWHm9Z5hybNCOQYUz0ETIxPHdXk0JBMy6wqsZy35B6dtFKfSbSNA5xJoIAFwipVZCZKDZ081kWxX7NQ8zWYRo0LwQtWCR9AAUSo22ESdqV2aHcbVP1xdEqUW0G0XLvUjamOUe3UcVRnK8Z95wohwwXAtTy-35Mh6MDW3_E45zQdH4mV__srpKNRFCFOz26eqgFEojvuWVT7D5zC5Ri1-crcbcQn4VMr8koqeRLb0K7vsAZpCJ35r86QuekB5mx42vh1x1sbtO0CFVp8mJxxHKGbGLOa1iVbyCyHLFJDj3Aw03ln6O_SUqDrXJL6uuD-qvyp1jptOZDARMvkr_Gxa6cMNd-kso0zqgiNS7AmKrmX2PsdbPhRZ5cMTbyIFfplAoLjbHcf1DQV4xuJS0d16yG_sKTZ1qZhLhbyOuQtunS4vGzk4cQ1UdMFLZpC1OOsOfbv4BYX4c35HlDw524qfuZmdAG3GJm_VejJPsFVEj8A8JNedSneI2QJ-XyUEnVeZVy-XK25sOQ-X-3LnkpmdF24pK4_1j7v3xA56FzD4KxEkmEdhGdvhVo7MuTmFK4z6w5Gjb7Dhd78X19-zojJXDIgQIgHzkY8d0aZTJoijqr4tFNBtydOxHeIepMiRvrBeo7v0z-7CMVtkfoNo4OWNFIAA",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": 1797568236.78401,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
