@@ -55,7 +55,7 @@
       "value": "4b6df805-3f75-446a-bfb9-9c5c88b492b4",
       "domain": "rewards.bing.com",
       "path": "/",
-      "expires": 1829956542.432232,
+      "expires": 1829956848.312021,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -391,18 +391,6 @@
       "sameSite": "None"
     },
     {
-      "name": "rn_SID",
-      "value": "3355E2668F5E6A611558FA5B8E216BF0",
-      "domain": "rewards.bing.com",
-      "path": "/",
-      "expires": 1798420551.262832,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None",
-      "partitionKey": "https://bing.com",
-      "_crHasCrossSiteAncestor": false
-    },
-    {
       "name": "MS0",
       "value": "213eede34be448f6af861bbeb83b76e0",
       "domain": ".microsoft.com",
@@ -449,16 +437,6 @@
       "path": "/",
       "expires": 1798421750.424869,
       "httpOnly": true,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "ai_session",
-      "value": "rTM/h1rPMxULSTan+VvKi7|1798389339726|1798420542434",
-      "domain": "rewards.bing.com",
-      "path": "/",
-      "expires": 1798422342,
-      "httpOnly": false,
       "secure": true,
       "sameSite": "None"
     },
@@ -529,6 +507,28 @@
       "path": "/",
       "expires": -1,
       "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "rn_SID",
+      "value": "1B0DDC05867369A201A7C438872D6824",
+      "domain": "rewards.bing.com",
+      "path": "/",
+      "expires": 1798422647.560031,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://bing.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "ai_session",
+      "value": "rTM/h1rPMxULSTan+VvKi7|1798389339726|1798420848314",
+      "domain": "rewards.bing.com",
+      "path": "/",
+      "expires": 1798422648,
+      "httpOnly": false,
       "secure": true,
       "sameSite": "None"
     }
