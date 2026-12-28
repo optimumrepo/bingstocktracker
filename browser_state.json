@@ -55,7 +55,7 @@
       "value": "4b6df805-3f75-446a-bfb9-9c5c88b492b4",
       "domain": "rewards.bing.com",
       "path": "/",
-      "expires": 1829997645.125671,
+      "expires": 1829997942.368256,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -65,7 +65,7 @@
       "value": "AikJ8g9busNBp1e7VGlRhdI",
       "domain": "login.microsoftonline.com",
       "path": "/",
-      "expires": 1801053646.135154,
+      "expires": 1801053943.529264,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
@@ -391,16 +391,6 @@
       "sameSite": "None"
     },
     {
-      "name": "esctx-fTsKq1ZWkv8",
-      "value": "BgABCQEAAAAzF5YPKPwSTqC8XzWCiRLNRXZvU3RzQXJ0aWZhY3RzDQAAAAAAg8hGVvYI1TULV-ME4mH5UCPhgJBtJtQA_W8cSEzmAfQzvWv5xeNsEGzGcxrR0KcybSQ4uo0ccm4ZDHbQ7ssb62uKbYVZL8mjvgnzxxA6PnEiMTohfGAfCSIR_BTeFmdJGhNUk9UwjxN-YJ3xvsDpuoPbbmvSinfluZ7tkpW_ZvGiCrDCytZJcgBY0cdHxiRoQt-p2Qu7XVuorUBfwAk-miIZwzwvU9i9rnoLKBCr0ny12gXQK3nvHik7zzPh8ZWkH1Hi4-74IertVmNiwYyssLU0IghMEDwgUkxgo0ccgBIZg2OE8-WUSORX-1QfbVi_zl-2Y5zTFuZTr63FBps2WaVGKVES6i9pU21ABFnkDshQlLW0ZG6ivz3A2pMG-1LXzGkDALFxR2bmcRj_dPdASDcLW1EGOjB9qBM5-G2jEjU-xq2_nYTZGmR44UeBzhqCN9cc8b-x2kqRd2Ad4LMTxm96N_U4IH2b6t9QymNQC-biMOhNo6V6APlINz-iwiVWRm2ZsZr3hXFLeHcbb3njDmy5zNDls8tEmAgj94OLi5CH94dafNpBDkvgvXxH9ksvRIOzi9B3NAekh9CqTkc0fpCRRNk3HGwbn2qs2WH6r3Rfd6Pdi1W09kZf-Uw2fHLXdgunZC9GKF0IuUif-4HHDjYVMuxLsZklIAsluzsqpc5Q4VsbYkyNFBMBarxcbvp9IAA",
-      "domain": ".login.microsoftonline.com",
-      "path": "/",
-      "expires": 1798461943.675685,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
       "name": "esctx-2EZqssQ54",
       "value": "BgABCQEAAAAzF5YPKPwSTqC8XzWCiRLNRXZvU3RzQXJ0aWZhY3RzDQAAAAAAliba9A_KB_8zhtl5NXRy3Ct-bkRw91wI1felooCF2e7hDm1OgIb_TW1FYI2NaGLi9c-KPYetTalnDZlFFIiAatNkJPn_91_cLmofnya5Pq9WlJuyq--4MUow2AAN6viNADGL-L9GbLI-5meRYK3PXVELfjFPZ_HRNQTaObb6TnM_Hl-lTiXhE7QWnr3oj9JgTFzl0vMozSZZBV6AZBQcgRQh1SDgv5n1YhYrV6Wtl0HFjPx3Y938AM0--07mcA42ntZTwrjEeKcDOTSv2p8yV9UTWAuIauJiNZVBeEk9jRuH3rpujHCqKHXBnYz8AB0PTts0I75zNLF0YYT6FMaqOkgaWnIZ_96DjzczLRzlBgfmZYxpVgF3fWLirfXGI04PZq5TfMi9X0vqR5ELBu5kVFM-qFyisjDeku-FwTE1bamph3ZzFyCBARFoxNviQjXv7r8om3jFSVsmr9bm_gzXEXCKWn1KjHbgTLklmzccI3DjF4gcy3YvW7Cd3x7rJTUU8CKdJbZaJGnlIX2V3SUkpaOcpUWNC3nOPYEKoWnawtaMKBj9RLUupb_oXmiXxr6C5gLTcWSBggkNkdORgrxPP1FRmNFvAUkKcP4LFjlegCCddaMxfBubg8u_w9QsW2_wfCZlz6c507bo7eMWtjOwPSH72eWPCARaTe0SO1_zBW_krP9BKJ4Kslfs9yTL1bU-IAA",
       "domain": ".login.microsoftonline.com",
@@ -436,16 +426,6 @@
       "domain": ".microsoft.com",
       "path": "/",
       "expires": 1798463136.428107,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "ai_session",
-      "value": "rTM/h1rPMxULSTan+VvKi7|1798389339726|1798461645127",
-      "domain": "rewards.bing.com",
-      "path": "/",
-      "expires": 1798463445,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -516,6 +496,38 @@
       "domain": ".login.live.com",
       "path": "/",
       "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "rn_SID",
+      "value": "23075B0092906E233E02433D93F86F3A",
+      "domain": "rewards.bing.com",
+      "path": "/",
+      "expires": 1798463742.71285,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://bing.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "ai_session",
+      "value": "rTM/h1rPMxULSTan+VvKi7|1798389339726|1798461942370",
+      "domain": "rewards.bing.com",
+      "path": "/",
+      "expires": 1798463742,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "esctx-b8zSWvfhGJQ",
+      "value": "BgABCQEAAAAzF5YPKPwSTqC8XzWCiRLNRXZvU3RzQXJ0aWZhY3RzDQAAAAAAuHr95LvXB_bu6cAYxHyqM77PGw0_OPJiwb8zAW12lT--BrHrYy08Z4cIS7yuQ_iuXvLHjLU0-F5V9ThchF486StIDWM8Z8W1165VeBXpnIEMKaDzRA5Uh8rEeF5PUvwxcywh5tKUJbzVE_eO3pSloEa61-YpjRSRvWB6KrzOZV-W92_zpCEZwd1gS0y6wVI0Z8yquNQUHrK_rvAM1p6jMIh0cQm59GDQDsTwj45-MHvB_KTnVhFz5_RHMdbpMD5fpi-Sh3eZGS4IkRzNpag-JdpW1AmHTSPBTo12LXGxWHt_U2wPtqcguHeVjTuJyS7Q64TJ7dCtfZSVhbhjN2x73qUmFUWa87CLAfYYOhLteP806bj2O4dBRRlzey_FFINVVlqGq4NYlwHKqnEnmCVpLbjZavxfZ2xXg_JXtIfk31Rzn2e4yBVJwXb4pmojTz5bu_Sj3eqLYaP_Y9iWjGJcZI6X80nsHzSBiMRAlMZecIBTjRQvb3xi47t5k0ORvkL6hukmJCimzFru1sXOzJld92jdQb_r19SLrz3DyYh8yRx0rTXcl6ObDECZLyyZ1Hkk8b-Td1V-m5CCdIv6JrUbkEmG6F5tR1wxQuC_1ZgzJpmQaNIUjDbDDsS1OCoSEB13ZXpGKzbe9cO3U0paTOFKQGP_LVE80LSw_3kdifZCBlyVf4_uNJm2Ee1xss_7LaV1IAA",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": 1798463443.52921,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
