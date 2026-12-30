@@ -55,7 +55,7 @@
       "value": "4b6df805-3f75-446a-bfb9-9c5c88b492b4",
       "domain": "rewards.bing.com",
       "path": "/",
-      "expires": 1830194445.59589,
+      "expires": 1830194737.193841,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -65,7 +65,7 @@
       "value": "AikJ8g9busNBp1e7VGlRhdI",
       "domain": "login.microsoftonline.com",
       "path": "/",
-      "expires": 1801250446.544419,
+      "expires": 1801250737.399327,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
@@ -391,16 +391,6 @@
       "sameSite": "None"
     },
     {
-      "name": "MS0",
-      "value": "503bb7e16989447aaa71590d98de73f3",
-      "domain": ".microsoft.com",
-      "path": "/",
-      "expires": 1798658449.248304,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
       "name": "esctx-PXZND831Ulc",
       "value": "BgABCQEAAAAzF5YPKPwSTqC8XzWCiRLNRXZvU3RzQXJ0aWZhY3RzDQAAAAAALww17_qFOL5Pb4n58hn0qsAmX3rxKo5PJ3YlrGBY_USMCNdjnRv9CW1_CrxHO50D05JlzD_Hc7cDPlTDEy1kUcOkpLd3Mp_AYlW_JGF21gbRG0xHNuX_NE4CiBTONj4pJzBbJXQfvwZ7hziyNJj04SDWDC6FuAkUThIwCvcVI7unTiKlKHyCkFtnb7fAVZfR_6ToejXYKswskPD9W7BxuOythFoV9PBTQAa9JOouIMf-BWFRXWq-BnfyHGPq7dhjqxl94nht5Q0iH7M44DJdKRA95jx0fZ2LWGgJI_1LlEvXLNtnDfPEb_NqwN4yP2SqczB6v2dqM7PyNlTtjKdJAh0LC6cvKcdcv01RJoPWXuvHj8xoJp2I4NtxA4TIfjh2E_e-I2drCeXBW6FT0Y6dLn2EQvi980U8XbVWIrMkAtkk8tCt-0Exq7xACHuhieybqEoPt2Pt0AmknJjoy9wdmm-HaA2XiJt5W02VLBQGWMA3zvyLL2URxrNjT7JSoZ5D0oWGX0WZwzMkL9pU3q8x-B7kMx9jiJVjKO1ElvnHfW9_7MFrIJiCBLV1duPbC02XgNs77ORfVyrPf3bmNmxE0eqJ43N60IUv4He7idr960QIqiLIlupPFw5GL2Y2GifR3C2h6cdG6NGuAWAkYAX1E40egRvzxCcM9MdM3FnODtgu2v-9oOeAKM_hXY3xLVHjIAA",
       "domain": ".login.microsoftonline.com",
@@ -461,16 +451,6 @@
       "sameSite": "None"
     },
     {
-      "name": "ai_session",
-      "value": "xuM1inxNllQS/ySsurXA+R|1798648862038|1798658445599",
-      "domain": "rewards.bing.com",
-      "path": "/",
-      "expires": 1798660245,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
       "name": "MSPRequ",
       "value": "id=N&lt=1798658445&co=0",
       "domain": ".login.live.com",
@@ -527,6 +507,48 @@
       "path": "/",
       "expires": -1,
       "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "rn_SID",
+      "value": "000443A0BF346242116D5B9FBE5F63FE",
+      "domain": "rewards.bing.com",
+      "path": "/",
+      "expires": 1798660537.181588,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://bing.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "ai_session",
+      "value": "xuM1inxNllQS/ySsurXA+R|1798648862038|1798658737197",
+      "domain": "rewards.bing.com",
+      "path": "/",
+      "expires": 1798660537,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "esctx-RVbsbw5BUZU",
+      "value": "BgABCQEAAAAzF5YPKPwSTqC8XzWCiRLNRXZvU3RzQXJ0aWZhY3RzDQAAAAAA3fvcJYTHj5nFjG0TjfDCa-u0IObNYyl80vvDpbH5lhIklZOknTFRiVxLaDOQcfCroemONfES267rZhpMd_hCKqW94EVi9wyugsbdttL49qaTqTkLcrhuq2p3HFzZlsvnH3sMFSDAS-HNjmGpIbpZyVq9JmP1-9qFmPPVez4dugzy5wkzDQLNIFkCtCRwEoDkZvD1YGwI0QoqYRsogimAn7A1p3aOD8q3_9kxdkl9u6fFiN-tP8X31X9jzp0GI-5XL2YX-ItVsy_VelkzvYjjf7l3u-v5fievbTVSFt2W0ihEwTLzt-RGyv-LAV2WezIqM8xI4Z0QpfHzIRkw3DlVZfB38IGaLKtMk_7498BWB2yd4V7eOB3xP8SNGoK55Op-eRw6duYGOtyPMT8PyXHR1MYzAfvSScqP2OYGEHFyaMlkUGjgQd_vr5kVob5MoHZRda9wwp9xnNlSjfZ6UnVNkn58Vb74GVddOVqgMiROI9OrArM_a5kze3BiRZVn2loG6HNcn-PTsatuI_DJEQNeeZ1kJutc-zNsrBf43wmh78G5iO_4sqfKCvuXbyTqcc2YrTkTatSw3l6hVFDt9m8qyi3iRZRUvSTMq6y-bGkOlBzKuTnrwg6QCNHXtLCF8p75VvV4jBrk0Jb51Z91z-QhZp4dsPv6sWe0QLaTYwJx9QU5ZWl4PA8qWaFyHEkHYP-fIAA",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": 1798660237.399236,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MS0",
+      "value": "9ec35be9e4114d9c99011353128b114c",
+      "domain": ".microsoft.com",
+      "path": "/",
+      "expires": 1798660538.686555,
+      "httpOnly": false,
       "secure": true,
       "sameSite": "None"
     }
