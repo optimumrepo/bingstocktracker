@@ -55,7 +55,7 @@
       "value": "4b6df805-3f75-446a-bfb9-9c5c88b492b4",
       "domain": "rewards.bing.com",
       "path": "/",
-      "expires": 1830344461.932525,
+      "expires": 1830344736.265109,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -65,7 +65,7 @@
       "value": "AikJ8g9busNBp1e7VGlRhdI",
       "domain": "login.microsoftonline.com",
       "path": "/",
-      "expires": 1801400463.076939,
+      "expires": 1801400737.455939,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
@@ -391,18 +391,6 @@
       "sameSite": "None"
     },
     {
-      "name": "rn_SID",
-      "value": "1DC7DA988E636FFB19EEC2D98F426EA1",
-      "domain": "rewards.bing.com",
-      "path": "/",
-      "expires": 1798808733.219953,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None",
-      "partitionKey": "https://bing.com",
-      "_crHasCrossSiteAncestor": false
-    },
-    {
       "name": "esctx-v3dvjAJV9nA",
       "value": "BgABCQEAAAAzF5YPKPwSTqC8XzWCiRLNRXZvU3RzQXJ0aWZhY3RzDQAAAAAAPS1-249sX0lJsaN2d_UOBDIJZTzBy6tRMaPJADor4xKmQkjCcpZXUddzUGjP_hq3fT_MQKwSYCLjmRjdkkHAS0dth9GWH_lMCx-Uo41aI11mCZdYRxNbu3qjzERGM11Bw_wAC7Dwftsqg1CC_1a6ryRaCAc-051U_CpWLUIDy_oXv8M2bNLg4rGDfShWQXUyyWFFyejVGOktIEr7-CIfMFh7bcXTv0fOf8jQj6i2FyhIHex3WgpHFEdD28b6KMFvNgF5NSG7W8VL6tGumBSxW2eHu9ARETG1LCLVn1WtGjbcpajBsIyfJrixb2_LwELoyW3_3JoR9lHbpQf4JFwNFz0bYgW5lef_sBN4QdVSHke5gDikJakt0tJg8111sgP47lZX02Ect53tRnPi7atFUvD2RJ_UsYfGJynXS-m7xgsEquaqm0WZeMmNs2OV-tXj5HTqTNwfShsLrtdckYZEC72P6qNseH5kU7GhoChEkeeBTcWUaLHT6xlWQ9gNtiUR_xPwFJ1f7l3y-9wMXGhuaXOBs_ApuDeS_hkDjwKKeChV5i5MGOG9YKjI0ljnlKYcSMLrXzVZqN_gozY7nPZEIZ53WN48nUqbpy7aQg-O8CNCBRw7pV9jPOhsO8c1Woczj7MZiLgmxLzJLWT4jShkZLNKyz71OAeyrOIig9_4PeO56ZYnbykyJ9WOqP5Yr9ovIAA",
       "domain": ".login.microsoftonline.com",
@@ -458,16 +446,6 @@
       "domain": ".microsoft.com",
       "path": "/",
       "expires": 1798809934.592321,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "ai_session",
-      "value": "E5AQx3ScHMTQ4Dm+Lvn+2/|1798735545074|1798808461934",
-      "domain": "rewards.bing.com",
-      "path": "/",
-      "expires": 1798810261,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -538,6 +516,38 @@
       "domain": ".login.live.com",
       "path": "/",
       "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "rn_SID",
+      "value": "0CBE42B7ABC3621F32895AF6AA546306",
+      "domain": "rewards.bing.com",
+      "path": "/",
+      "expires": 1798810536.687823,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://bing.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "ai_session",
+      "value": "E5AQx3ScHMTQ4Dm+Lvn+2/|1798735545074|1798808736268",
+      "domain": "rewards.bing.com",
+      "path": "/",
+      "expires": 1798810536,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "esctx-WiEKuTCUMU",
+      "value": "BgABCQEAAAAzF5YPKPwSTqC8XzWCiRLNRXZvU3RzQXJ0aWZhY3RzDQAAAAAAvRtSGFTxONycKYBzAMmA9Z2iu6gBFcNS2ICR9VMnAm1y6IWPAmLfTuw_52fAXCRgAHiQyPauKTc9luwwdm5Jc48df0hAjPRlOXGlbnUFimsm4vLoRI3PMTiTPmUvVCIc87AyI--51ogb61EyI9kPiK93f9THUAg27YgBlH00DBErbylGgmWAu7-QALo6acl-gwJkl7yAeuqeqr8YkZKDQAiaOpgT81bCPqm0SeQpN5q36wdbweXQDSKURhANkGCZ_j_AK2Jq2eplF3jE3CzFphvGNhDa_icdSX0zjQ-BaAXS-N8czYawP1fJBw_LSkCvX_mwiHx7M8Vub74yl8PoVfGwTbuxB0BQRM1CjHKXr8oVj_OuUWm91DwAKC6p_XFiPP17DfqPwmkONvecSbv3XJp9jHRO8JydmVmWvJ6IZMq4Tzusb97KF4eREKmG-x_oqoBxNyS3w9nWw3pL2XsvCmn-xhaMFw71NRwGG4FQJgmuGLe9rWrFMvo--7RS6U51OYgrSdX_jg8_4E3SnmmrgdH7xUoHmbdscjMmboJwh8kTAZ4o-4NuRhZ81zIEddEXtuBvf9B4skYAh-5fobKoVsiuBmzGkY-VS6LG-2AtFYMkLTbKJ_ryL1pttKqE6ldRcmVzunjSKT5ySoCCq88wDcUljMRMHLWwR9Yr-hvlxxpmOhT0HybUqeZAkRI3DJyuIAA",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": 1798810237.455886,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
